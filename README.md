@@ -1,6 +1,6 @@
 ### Описание
  Форма и АПИ регистрации новых контактов, извещение чат-бот в Telegram 
-
+ (laravel 12.0, docker, jobs, monolog:TelegramBotHandler)
 
 ### Установка
 
