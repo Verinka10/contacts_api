@@ -35,9 +35,9 @@ Telegram:
 	TELEGRAM_API_KEY
 	TELEGRAM_CHANNEL
 	
-Test ():
+Test:
+
 	artisan test
-	# or
 	docker-compose exec php-fpm php artisan test
-    
+	
     
